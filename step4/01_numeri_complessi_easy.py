@@ -27,9 +27,9 @@ import matplotlib.pyplot as plt
 # ---------------------------------------------------------------
 # 1) PARAMETRI INIZIALI
 # ---------------------------------------------------------------
-z0 = 0.5 + 0.5j
-c = -0.4 + 0.2j
-N_PASSI = 2
+z0 = 0
+c = 0.2
+N_PASSI = 30
 assi_limite = 5
 
 sequenza_punti = [z0]
