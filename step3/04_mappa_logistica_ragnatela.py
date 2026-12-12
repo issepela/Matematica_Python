@@ -118,9 +118,9 @@ assi_mappa.legend(loc="upper left", fontsize=8)
 
 linea_tempo, = assi_tempo.plot([], [], marker="o", color="tab:green")
 
-cursore_r = Slider(figura.add_axes((0.10, 0.17, 0.38, 0.03)), "r", 0.0, 5.0,
+cursore_r = Slider(figura.add_axes((0.10, 0.17, 0.38, 0.03)), "r", -4, 5.0,
                    valinit=R_INIZIALE, valstep=0.01)
-cursore_x0 = Slider(figura.add_axes((0.10, 0.10, 0.38, 0.03)), "x0", 0.01, 0.99,
+cursore_x0 = Slider(figura.add_axes((0.10, 0.10, 0.38, 0.03)), "x0", -2, 5,
                     valinit=X0_INIZIALE, valstep=0.01)
 
 pulsante_pausa = Button(figura.add_axes((0.58, 0.12, 0.10, 0.06)), "Pausa")

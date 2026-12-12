@@ -56,8 +56,8 @@ ANNI_DI_ASSESTAMENTO = 1000   # anni "buttati via" (il transitorio)
 PUNTI_PER_R = 100             # anni che disegniamo per ogni r
 X_INIZIALE = 0.3              # la popolazione iniziale (non conta!)
 
-R_MIN = 3.82                  # valore minimo di r
-R_MAX = 3.86                  # valore massimo di r
+R_MIN = 2               # valore minimo di r
+R_MAX = 4                  # valore massimo di r
     
 if R_MIN >= R_MAX:
     raise ValueError("R_MIN deve essere minore di R_MAX")
@@ -71,11 +71,13 @@ x = np.full(N_VALORI_R, X_INIZIALE)
 
 for _ in range(ANNI_DI_ASSESTAMENTO):
     x = r * x * (1 - x)           # la solita formula, per tutti gli r insieme
+    #x = r/4*np.sin(np.pi*x)
 
 punti_r = []
 punti_x = []
 for _ in range(PUNTI_PER_R):
     x = r * x * (1 - x)
+    #x = r/4*np.sin(np.pi*x)
     punti_r.append(r)
     punti_x.append(x)
 
